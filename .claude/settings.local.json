@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.pearldentalcenter.com)",
+      "WebSearch",
+      "WebFetch(domain:www.revenuewell.com)",
+      "WebFetch(domain:s8e8.com)",
+      "WebFetch(domain:delmain.co)",
+      "WebFetch(domain:www.pearldentalcenter.net)",
+      "WebFetch(domain:www.yelp.com)",
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:www.beaumontperiodontics.com)",
+      "WebFetch(domain:beehivedental.com)",
+      "WebFetch(domain:perlsmile.co)",
+      "WebFetch(domain:reviews.birdeye.com)",
+      "WebFetch(domain:www.carecredit.com)",
+      "WebFetch(domain:www.homesleydental.com)",
+      "WebFetch(domain:thegleamery.com)",
+      "WebFetch(domain:pearldentalcenter.com)",
+      "Bash(npm --version)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest --version)",
+      "Bash(npx create-next-app@latest:*)"
+    ]
+  }
+}
